@@ -1,0 +1,627 @@
+[
+  {
+    "id": "1",
+    "generation": 20,
+    "generationChinese": "廿世",
+    "name": "黄德明",
+    "styleName": "字光明",
+    "birthYear": 1737,
+    "deathYear": 1809,
+    "birthLunar": "康熙五十六年",
+    "deathLunar": "嘉庆十四年",
+    "fatherId": null,
+    "spouses": [
+      {
+        "name": "李氏",
+        "birth": "1740",
+        "death": "1810",
+        "note": "诰封安人"
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄伦文",
+        "黄伦武"
+      ],
+      "daughters": [
+        "黄氏（适张）"
+      ]
+    },
+    "adoption": "",
+    "biography": "清太学生，以子贵诰封奉直大夫",
+    "avatar": ""
+  },
+  {
+    "id": "2",
+    "generation": 21,
+    "generationChinese": "廿一世",
+    "name": "黄伦文",
+    "styleName": "字成章",
+    "birthYear": 1760,
+    "deathYear": 1825,
+    "birthLunar": "乾隆二十五年",
+    "deathLunar": "道光五年",
+    "fatherId": "1",
+    "spouses": [
+      {
+        "name": "王氏",
+        "birth": "1765",
+        "death": "1830",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄肇修",
+        "黄肇基"
+      ],
+      "daughters": [
+        "黄氏（适李）"
+      ]
+    },
+    "adoption": "",
+    "biography": "邑庠生，候选训导",
+    "avatar": ""
+  },
+  {
+    "id": "3",
+    "generation": 21,
+    "generationChinese": "廿一世",
+    "name": "黄伦武",
+    "styleName": "字建功",
+    "birthYear": 1765,
+    "deathYear": 1830,
+    "birthLunar": "乾隆三十年",
+    "deathLunar": "道光十年",
+    "fatherId": "1",
+    "spouses": [
+      {
+        "name": "陈氏",
+        "birth": "1770",
+        "death": "1835",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄肇业"
+      ],
+      "daughters": []
+    },
+    "adoption": "",
+    "biography": "太学生，诰封武德骑尉",
+    "avatar": ""
+  },
+  {
+    "id": "4",
+    "generation": 22,
+    "generationChinese": "廿二世",
+    "name": "黄肇修",
+    "styleName": "字继业",
+    "birthYear": 1785,
+    "deathYear": 1850,
+    "birthLunar": "乾隆五十年",
+    "deathLunar": "道光三十年",
+    "fatherId": "2",
+    "spouses": [
+      {
+        "name": "张氏",
+        "birth": "1790",
+        "death": "1855",
+        "note": "诰封宜人"
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄本立",
+        "黄本正"
+      ],
+      "daughters": [
+        "黄氏（适王）",
+        "黄氏（适赵）"
+      ]
+    },
+    "adoption": "",
+    "biography": "清贡生，候选教谕，修撰族谱",
+    "avatar": ""
+  },
+  {
+    "id": "5",
+    "generation": 22,
+    "generationChinese": "廿二世",
+    "name": "黄肇基",
+    "styleName": "字开泰",
+    "birthYear": 1790,
+    "deathYear": 1855,
+    "birthLunar": "乾隆五十五年",
+    "deathLunar": "咸丰五年",
+    "fatherId": "2",
+    "spouses": [
+      {
+        "name": "刘氏",
+        "birth": "1795",
+        "death": "1860",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄本固"
+      ],
+      "daughters": [
+        "黄氏（适钱）"
+      ]
+    },
+    "adoption": "",
+    "biography": "太学生，候选县丞",
+    "avatar": ""
+  },
+  {
+    "id": "6",
+    "generation": 22,
+    "generationChinese": "廿二世",
+    "name": "黄肇业",
+    "styleName": "字继承",
+    "birthYear": 1795,
+    "deathYear": 1860,
+    "birthLunar": "乾隆六十年",
+    "deathLunar": "咸丰十年",
+    "fatherId": "3",
+    "spouses": [
+      {
+        "name": "周氏",
+        "birth": "1800",
+        "death": "1865",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄本元"
+      ],
+      "daughters": []
+    },
+    "adoption": "",
+    "biography": "武庠生，候选把总",
+    "avatar": ""
+  },
+  {
+    "id": "7",
+    "generation": 23,
+    "generationChinese": "廿三世",
+    "name": "黄本立",
+    "styleName": "字树德",
+    "birthYear": 1810,
+    "deathYear": 1875,
+    "birthLunar": "嘉庆十五年",
+    "deathLunar": "光绪元年",
+    "fatherId": "4",
+    "spouses": [
+      {
+        "name": "孙氏",
+        "birth": "1815",
+        "death": "1880",
+        "note": "诰封恭人"
+      },
+      {
+        "name": "吴氏",
+        "birth": "1820",
+        "death": "1885",
+        "note": "侧室"
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄教善",
+        "教具材"
+      ],
+      "daughters": [
+        "黄氏（适郑）",
+        "黄氏（适冯）"
+      ]
+    },
+    "adoption": "",
+    "biography": "清举人，候选知县，加同知衔",
+    "avatar": ""
+  },
+  {
+    "id": "8",
+    "generation": 23,
+    "generationChinese": "廿三世",
+    "name": "黄本正",
+    "styleName": "字端方",
+    "birthYear": 1815,
+    "deathYear": 1880,
+    "birthLunar": "嘉庆二十年",
+    "deathLunar": "光绪六年",
+    "fatherId": "4",
+    "spouses": [
+      {
+        "name": "赵氏",
+        "birth": "1820",
+        "death": "1885",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄教忠"
+      ],
+      "daughters": [
+        "黄氏（适陈）"
+      ]
+    },
+    "adoption": "",
+    "biography": "太学生，候选州同",
+    "avatar": ""
+  },
+  {
+    "id": "9",
+    "generation": 23,
+    "generationChinese": "廿三世",
+    "name": "黄本固",
+    "styleName": "字坚贞",
+    "birthYear": 1820,
+    "deathYear": 1885,
+    "birthLunar": "嘉庆二十五年",
+    "deathLunar": "光绪十一年",
+    "fatherId": "5",
+    "spouses": [
+      {
+        "name": "钱氏",
+        "birth": "1825",
+        "death": "1890",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄教义"
+      ],
+      "daughters": []
+    },
+    "adoption": "",
+    "biography": "邑庠生，候选训导",
+    "avatar": ""
+  },
+  {
+    "id": "10",
+    "generation": 23,
+    "generationChinese": "廿三世",
+    "name": "黄本元",
+    "styleName": "字始基",
+    "birthYear": 1825,
+    "deathYear": 1890,
+    "birthLunar": "道光五年",
+    "deathLunar": "光绪十六年",
+    "fatherId": "6",
+    "spouses": [
+      {
+        "name": "孙氏",
+        "birth": "1830",
+        "death": "1895",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄教信"
+      ],
+      "daughters": [
+        "黄氏（适李）"
+      ]
+    },
+    "adoption": "",
+    "biography": "武庠生，候选千总",
+    "avatar": ""
+  },
+  {
+    "id": "11",
+    "generation": 24,
+    "generationChinese": "廿四世",
+    "name": "黄教善",
+    "styleName": "字从善",
+    "birthYear": 1840,
+    "deathYear": 1905,
+    "birthLunar": "道光二十年",
+    "deathLunar": "光绪三十一年",
+    "fatherId": "7",
+    "spouses": [
+      {
+        "name": "李氏",
+        "birth": "1845",
+        "death": "1910",
+        "note": "诰封宜人"
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄材俊",
+        "黄材杰"
+      ],
+      "daughters": [
+        "黄氏（适张）",
+        "黄氏（适王）"
+      ]
+    },
+    "adoption": "",
+    "biography": "清贡生，候选教谕，热心公益",
+    "avatar": ""
+  },
+  {
+    "id": "12",
+    "generation": 24,
+    "generationChinese": "廿四世",
+    "name": "黄教具材",
+    "styleName": "字成器",
+    "birthYear": 1845,
+    "deathYear": 1910,
+    "birthLunar": "道光二十五年",
+    "deathLunar": "宣统二年",
+    "fatherId": "7",
+    "spouses": [
+      {
+        "name": "周氏",
+        "birth": "1850",
+        "death": "1915",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄材伟"
+      ],
+      "daughters": [
+        "黄氏（适赵）"
+      ]
+    },
+    "adoption": "过继给叔父黄本正为嗣",
+    "biography": "太学生，候选县丞",
+    "avatar": ""
+  },
+  {
+    "id": "13",
+    "generation": 24,
+    "generationChinese": "廿四世",
+    "name": "黄教忠",
+    "styleName": "字尽忠",
+    "birthYear": 1850,
+    "deathYear": 1915,
+    "birthLunar": "道光三十年",
+    "deathLunar": "民国四年",
+    "fatherId": "8",
+    "spouses": [
+      {
+        "name": "吴氏",
+        "birth": "1855",
+        "death": "1920",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄材强"
+      ],
+      "daughters": []
+    },
+    "adoption": "",
+    "biography": "武庠生，候选把总",
+    "avatar": ""
+  },
+  {
+    "id": "14",
+    "generation": 24,
+    "generationChinese": "廿四世",
+    "name": "黄教义",
+    "styleName": "字尚义",
+    "birthYear": 1855,
+    "deathYear": 1920,
+    "birthLunar": "咸丰五年",
+    "deathLunar": "民国九年",
+    "fatherId": "9",
+    "spouses": [
+      {
+        "name": "郑氏",
+        "birth": "1860",
+        "death": "1925",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄材勇"
+      ],
+      "daughters": [
+        "黄氏（适刘）"
+      ]
+    },
+    "adoption": "",
+    "biography": "邑庠生，热心教育",
+    "avatar": ""
+  },
+  {
+    "id": "15",
+    "generation": 24,
+    "generationChinese": "廿四世",
+    "name": "黄教信",
+    "styleName": "字守信用",
+    "birthYear": 1860,
+    "deathYear": 1925,
+    "birthLunar": "咸丰十年",
+    "deathLunar": "民国十四年",
+    "fatherId": "10",
+    "spouses": [
+      {
+        "name": "冯氏",
+        "birth": "1865",
+        "death": "1930",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄材智"
+      ],
+      "daughters": [
+        "黄氏（适陈）"
+      ]
+    },
+    "adoption": "",
+    "biography": "太学生，经商有道",
+    "avatar": ""
+  },
+  {
+    "id": "16",
+    "generation": 25,
+    "generationChinese": "廿五世",
+    "name": "黄材俊",
+    "styleName": "字英杰",
+    "birthYear": 1870,
+    "deathYear": 1935,
+    "birthLunar": "同治九年",
+    "deathLunar": "民国二十四年",
+    "fatherId": "11",
+    "spouses": [
+      {
+        "name": "陈氏",
+        "birth": "1875",
+        "death": "1940",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄肇基",
+        "黄肇业"
+      ],
+      "daughters": [
+        "黄氏（适杨）"
+      ]
+    },
+    "adoption": "",
+    "biography": "清末秀才，民国时期任乡绅",
+    "avatar": ""
+  },
+  {
+    "id": "17",
+    "generation": 25,
+    "generationChinese": "廿五世",
+    "name": "黄材杰",
+    "styleName": "字豪杰",
+    "birthYear": 1875,
+    "deathYear": 1940,
+    "birthLunar": "光绪元年",
+    "deathLunar": "民国二十九年",
+    "fatherId": "11",
+    "spouses": [
+      {
+        "name": "林氏",
+        "birth": "1880",
+        "death": "1945",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄肇祖"
+      ],
+      "daughters": [
+        "黄氏（适黄）"
+      ]
+    },
+    "adoption": "",
+    "biography": "经商，经营茶叶生意",
+    "avatar": ""
+  },
+  {
+    "id": "18",
+    "generation": 25,
+    "generationChinese": "廿五世",
+    "name": "黄材伟",
+    "styleName": "字宏大",
+    "birthYear": 1880,
+    "deathYear": 1945,
+    "birthLunar": "光绪六年",
+    "deathLunar": "民国三十四年",
+    "fatherId": "12",
+    "spouses": [
+      {
+        "name": "黄氏",
+        "birth": "1885",
+        "death": "1950",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄肇宗"
+      ],
+      "daughters": []
+    },
+    "adoption": "",
+    "biography": "清末贡生，民国时期任教师",
+    "avatar": ""
+  },
+  {
+    "id": "19",
+    "generation": 25,
+    "generationChinese": "廿五世",
+    "name": "黄材强",
+    "styleName": "字强壮",
+    "birthYear": 1885,
+    "deathYear": 1950,
+    "birthLunar": "光绪十一年",
+    "deathLunar": "一九五零年",
+    "fatherId": "13",
+    "spouses": [
+      {
+        "name": "张氏",
+        "birth": "1890",
+        "death": "1955",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄肇邦"
+      ],
+      "daughters": [
+        "黄氏（适吴）"
+      ]
+    },
+    "adoption": "",
+    "biography": "务农，勤劳朴实",
+    "avatar": ""
+  },
+  {
+    "id": "20",
+    "generation": 25,
+    "generationChinese": "廿五世",
+    "name": "黄材勇",
+    "styleName": "字勇敢",
+    "birthYear": 1890,
+    "deathYear": 1955,
+    "birthLunar": "光绪十六年",
+    "deathLunar": "一九五五年",
+    "fatherId": "14",
+    "spouses": [
+      {
+        "name": "李氏",
+        "birth": "1895",
+        "death": "1960",
+        "note": ""
+      }
+    ],
+    "children": {
+      "sons": [
+        "黄肇家"
+      ],
+      "daughters": [
+        "黄氏（适周）"
+      ]
+    },
+    "adoption": "",
+    "biography": "从军，曾任连长",
+    "avatar": ""
+  }
+]

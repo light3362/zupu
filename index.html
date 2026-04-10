@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>江西修水马坳鲍源黄氏族谱</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>江西修水马坳鲍源黄氏族谱</h1>
+            <p class="generation-poem">祖德高厚 伦纪肇修 兆生本立 教善材诸</p>
+        </header>
+        
+        <main class="main-content">
+            <div class="left-column">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="搜索成员...">
+                </div>
+                <div id="member-list" class="member-list">
+                    <!-- 成员列表将通过JavaScript动态生成 -->
+                </div>
+                <button id="add-member-btn" class="add-member-btn">添加成员</button>
+                <div class="data-actions">
+                    <button id="export-btn" class="data-btn">导出 JSON</button>
+                    <button id="import-btn" class="data-btn">导入 JSON</button>
+                    <input type="file" id="import-file" style="display: none;" accept=".json">
+                </div>
+            </div>
+            
+            <div class="right-column">
+                <div id="family-tree" class="family-tree"></div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>© 2026 江西修水马坳鲍源黄氏族谱</p>
+        </footer>
+    </div>
+    
+    <!-- 详情弹窗 -->
+    <div id="detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-name"></h2>
+            <div class="modal-body">
+                <!-- 详情内容将通过JavaScript动态生成 -->
+            </div>
+            <div class="modal-actions">
+                <button id="edit-btn" class="action-btn">编辑</button>
+                <button id="delete-btn" class="action-btn delete">删除</button>
+                <button id="save-btn" class="action-btn save" style="display: none;">保存</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 添加成员弹窗 -->
+    <div id="add-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>添加成员</h2>
+            <div class="modal-body">
+                <!-- 添加表单将通过JavaScript动态生成 -->
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-add-btn" class="action-btn">取消</button>
+                <button id="confirm-add-btn" class="action-btn save">确认添加</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 确认删除弹窗 -->
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content confirm-modal">
+            <h2>确认删除</h2>
+            <p>确定要删除该成员吗？删除后，其子节点将重新连接到祖父下。</p>
+            <div class="modal-actions">
+                <button id="cancel-delete-btn" class="action-btn">取消</button>
+                <button id="confirm-delete-btn" class="action-btn delete">确认删除</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
