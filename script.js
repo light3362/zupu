@@ -38,29 +38,10 @@ function showError(message) {
     alert(message);
 }
 
-// 显示配置提示
+// 显示配置提示（已禁用）
 function showConfigAlert() {
-    const alertDiv = document.createElement('div');
-    alertDiv.className = 'config-alert';
-    alertDiv.style.cssText = `
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        background-color: #ffcccc;
-        color: #cc0000;
-        padding: 15px;
-        text-align: center;
-        z-index: 1000;
-        border-bottom: 2px solid #cc0000;
-        font-weight: bold;
-    `;
-    alertDiv.innerHTML = `
-        🔧 云端配置未完成！请联系管理员配置 LeanCloud 密钥，否则数据将无法保存到云端。
-        <br>
-        <small>查看 DEPLOYMENT.md 了解配置步骤</small>
-    `;
-    document.body.insertBefore(alertDiv, document.body.firstChild);
+    // 暂时禁用配置提示
+    console.log('云端配置未完成！请联系管理员配置 LeanCloud 密钥');
 }
 
 // 初始化
@@ -450,19 +431,21 @@ function renderFamilyTree() {
                 type: 'tree',
                 data: [treeData],
                 top: '5%',
-                left: '20%',
+                left: '10%',
                 bottom: '5%',
-                right: '20%',
+                right: '10%',
                 symbolSize: 7,
-                edgeShape: 'curve',
-                edgeForkPosition: '63%',
+                edgeShape: 'polyline', // 直线连接
+                edgeForkPosition: '50%', // 分支位置
                 initialTreeDepth: null, // 显示所有层级
                 orient: 'vertical', // 垂直布局，根节点在顶部
                 roam: true, // 开启漫游功能
+                nodePadding: 20, // 节点间距（缩短连接线）
+                layerPadding: 30, // 层级间距（缩短连接线）
                 lineStyle: {
                     color: '#8B4513',
                     width: 2,
-                    curveness: 0.5
+                    curveness: 0 // 直线，无曲线
                 },
                 label: {
                     position: 'bottom',
